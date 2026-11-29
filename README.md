@@ -170,7 +170,7 @@ Claude나 ChatGPT의 일반 채팅은 저장소 주소를 주어도 README 한 �
 | [`starter/reference/`](starter/reference/) | 용어사전, 공공 AI·클라우드 기준과의 관계, 함께 볼 자료 | 실무자 |
 | [`starter/rules/`](starter/rules/) | 플랫폼별 개발 규칙(Apps Script, Google Cloud, Cloudflare, Cloudflare+Supabase)과 에이전트 안전 경계. 판정 뒤 [`CLAUDE.md`](CLAUDE.md)와 [`AGENTS.md`](AGENTS.md)에 연결합니다 | AI |
 | [`starter/templates/`](starter/templates/) | 앱마다 복사해 채우는 빈 양식. 판단 기록, 앱 README, 인수인계서, 파기 대장 | AI가 복사 |
-| [`agency/`](agency/) | 기관에 하나만 두는 문서. [AI 윤리·활용 가이드라인 샘플](agency/ai-guideline.md), [동의와 개인정보 처리방침](agency/consent.md)(판단 기준, 동의서 양식, 처리방침 조항 예시). 앱 폴더로 복사하지 않습니다 | 기관 담당자 |
+| [`agency/`](agency/) | 기관에 하나만 두는 문서. [AI 윤리·활용 가이드라인 샘플](agency/ai-guideline.md), [동의와 개인정보 처리방침](agency/consent.md)(판단 기준, 동의서 양식, 처리방침 조항 예시), [상품별 DPA 확인과 보관](agency/consent.md#상품별-dpa-확인과-보관). 앱 폴더로 복사하지 않습니다 | 기관 담당자 |
 | `DECISION.md` | 판정 뒤 생기는 판단 기록 | AI, 실무자 |
 | [`CHANGELOG.md`](CHANGELOG.md) | 버전 기록. 판단 기준이 바뀐 것을 버전별로 적고, 최근 3개 버전은 이 README 맨 위에도 있습니다 | 실무자 |
 | `app/` | 판정 뒤 앱 코드가 들어가는 자리. 처음에는 없습니다 | AI, 실무자 |

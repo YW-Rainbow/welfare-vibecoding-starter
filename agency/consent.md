@@ -137,7 +137,7 @@ AI 처리를 따로 동의받지 않는 대신 다음을 지킵니다.
 
 - [ ] 처리방침의 위탁·국외이전 목록에 실제 업체를 넣었다
 - [ ] 처리방침에 수탁자와 하위 수탁자(재수탁 업체)를 공개했다
-- [ ] 그 업체의 약관이나 DPA가 위탁 문서의 일곱 항목을 담고 있는지 확인하고, 약관 주소와 확인일을 기록했다(아래 "약관으로 맺는 위탁 계약")
+- [ ] 기관에 적용되는 약관과 DPA가 위탁 문서의 일곱 항목을 담는지 확인하고, 계약 문서와 적용 근거를 보관했다(아래 "약관으로 맺는 위탁 계약")
 - [ ] 민감정보를 저장하거나 AI로 분석한다면 그 DPA가 민감정보를 맡는다고 적고 있다(기관 기준). 저장소별 결과는 [`ai-guideline.md`](ai-guideline.md) 3부 1장의 저장 표에, AI 서비스별 결과는 [`sending-data-to-ai.md`](../starter/requirements/sending-data-to-ai.md)의 도구 표에 있다
 - [ ] 민감정보를 저장한다면 동의와 고지에 더해 담당자별 권한, 접속기록 2년 보관, 파기 절차 같은 안전조치를 갖췄다
 - [ ] 필요 없는 업체를 늘리지 않았다
@@ -147,7 +147,7 @@ AI 처리를 따로 동의받지 않는 대신 다음을 지킵니다.
 
 #### 약관으로 맺는 위탁 계약
 
-글로벌 AI·클라우드 업체는 기관마다 계약서를 따로 쓰지 않습니다. 기관 계정으로 가입할 때 동의하는 약관과 그 약관에 들어 있는 DPA가 위탁 계약서입니다. 개인정보보호위원회는 업체의 서비스를 이용하는 위탁이면 약관으로 계약을 맺을 수 있고, 문서의 형식과 이름은 묻지 않는다고 봅니다. 다만 법이 정한 다음 일곱 항목이 모두 들어 있어야 합니다(「개인정보 처리 통합 안내서」 171쪽). 일곱 항목이 약관에 있으면 기관이 서명본을 따로 받지 않아도 됩니다.
+기관이 계약한 상품에 적용되는 약관과 DPA(개인정보 처리 조건을 정한 계약 부속문서)를 확인합니다. 개인정보보호위원회는 서비스 이용 약관으로 위탁 계약을 맺을 수 있다고 안내합니다. 해당 약관과 DPA가 기관 계약에 적용되고 아래 일곱 항목을 모두 담으면 그 계약 문서로 위탁을 문서화할 수 있습니다. [개인정보보호위원회 「개인정보 처리 통합 안내서」 171쪽](https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=G010030040&nttId=11352)
 
 1. 위탁 업무의 목적 밖으로 개인정보를 처리하지 않는다(「개인정보 보호법」 제26조 제1항 제1호)
 2. 기술적·관리적 보호조치(같은 항 제2호)
@@ -157,7 +157,21 @@ AI 처리를 따로 동의받지 않는 대신 다음을 지킵니다.
 6. 업체가 가진 개인정보의 관리 현황 점검 같은 감독(같은 항 제4호)
 7. 업체가 의무를 어겼을 때의 손해배상 같은 책임(같은 항 제5호)
 
-예를 들어 OpenAI는 Services Agreement 5.3조로 DPA를 약관에 넣었습니다. DPA 1.2조(목적), 2.1조(기관의 지시에 따른 처리), 2.3조와 2.5조(비밀 유지와 보안), 2.8조(감사), 2.9조와 2.10조(재수탁 업체 공개와 반대 절차)가 위 항목에 해당합니다(2026-11-20 확인). 감사는 연 1회이고 비용은 기관이 내며, 손해배상은 약관의 책임 한도 안에서 집니다. 이런 조건은 작은 기관이 협상해 바꾸기 어렵습니다. AI 활용 담당자는 확인한 내용과 날짜를 기록해 둡니다. 이 기록이 기관이 업체를 감독했다는 근거가 됩니다.
+예를 들어 OpenAI는 기본계약 5.3조로 DPA를 계약에 넣습니다. 목적과 처리 범위는 DPA 1.2조와 별표 1, 보안과 감사는 2.5조와 2.8조, 재위탁은 2.9조와 2.10조에서 확인할 수 있습니다. 책임 범위는 기본계약도 함께 봅니다. [OpenAI 기본계약](https://openai.com/policies/services-agreement/) · [DPA 원문](https://openai.com/policies/data-processing-addendum/)
+
+#### 상품별 DPA 확인과 보관
+
+기관에서 계약한 상품명, 계약 상대방, 적용 버전과 확인일을 기록합니다. 적용된 기본 약관과 DPA 사본을 저장하고, 기관 계약에 포함됐음을 확인할 수 있는 주문서, 수락 화면 또는 수락 통지 등 실제로 확보한 근거를 함께 둡니다. 별도 서명본을 받았다면 함께 보관합니다. 아래는 문서와 확인 경로이며, 법정 일곱 항목은 기관에 적용되는 계약을 기준으로 대조합니다(2026-11-29 공개 링크 확인).
+
+| 상품 | 계약 적용 확인 | 보관할 문서 |
+|---|---|---|
+| Google Workspace(기관 계약이 적용되는 Gemini 포함) | 최고 관리자가 계정 → 계정 설정 → 법률 및 규정 준수에서 확인합니다. 기존 계약에 CDPA가 포함되지 않았다면 검토 후 수락할 수 있습니다. 유럽 데이터 보호법 적용 확인은 해당 법이 적용될 때 쓰는 별도 항목입니다. [관리 콘솔](https://admin.google.com/ac/companyprofile/legal?hl=ko) · [Google 도움말](https://knowledge.workspace.google.com/admin/compliance/privacy-compliance-and-records-for-google-workspace-and-cloud-identity?hl=ko) | [Cloud DPA 원문](https://cloud.google.com/terms/data-processing-addendum/) · [한국어 PDF](https://services.google.com/fh/files/misc/ko-cloud-data-processing-addendum-customers.pdf) |
+| Google Cloud(Gemini Enterprise Agent Platform 등) | Google Cloud 계약을 확인합니다. CDPA가 아직 계약에 포함되지 않았다면 콘솔의 IAM 및 관리자에서 검토·수락할 수 있습니다. [Google Cloud 수락 안내](https://support.google.com/cloud/answer/6329727?hl=en) | [Cloud DPA 원문](https://cloud.google.com/terms/data-processing-addendum/) · [한국어 PDF](https://services.google.com/fh/files/misc/ko-cloud-data-processing-addendum-customers.pdf) |
+| Google AI Studio의 유료 Gemini API | 추가 약관의 유료 서비스 항목이 이 상품에 적용되는 DPA를 지정합니다. [Gemini API 추가 약관](https://aistudio.google.com/docs/terms) | [Gemini API에 적용되는 Google DPA](https://business.safety.google/processorterms/) |
+| ChatGPT Business·Enterprise, OpenAI API 직접 계약 | 기본계약 5.3조에서 DPA 편입을 확인합니다. 별도 서명본이 필요하면 전자서명 양식을 이용합니다. [OpenAI 기본계약](https://openai.com/policies/services-agreement/) · [전자서명 양식](https://ironcladapp.com/public-launch/63ffefa2bed6885f4536d0fe) | [DPA 한국어 페이지](https://openai.com/ko-KR/policies/data-processing-addendum/) · [영문 PDF](https://cdn.openai.com/pdf/openai-data-processing-addendum.pdf) |
+| Claude Team·Enterprise, Claude API 직접 계약 | 상업용 약관을 수락하면 DPA도 함께 수락됩니다. 다른 플랫폼을 통해 쓰는 Claude는 해당 플랫폼의 계약을 확인합니다. [Anthropic 상업용 약관](https://www.anthropic.com/legal/commercial-terms) · [수락 안내](https://support.claude.com/en/articles/7996862-how-do-i-view-and-sign-your-data-processing-addendum-dpa) | [DPA 원문과 PDF 다운로드](https://www.anthropic.com/legal/data-processing-addendum) |
+| Microsoft 365 Copilot·Copilot Chat(기관용) | 기관의 Microsoft 라이선스 계약과 제품 약관을 확인합니다. Copilot Chat에서는 녹색 방패로 프롬프트와 응답에 기업용 데이터 보호가 적용되는지 확인합니다. Bing 웹 검색에는 별도 조건이 적용됩니다. [Microsoft 계약 안내](https://www.microsoft.com/licensing/faqs/123) · [Copilot Chat 보호 안내](https://learn.microsoft.com/ko-kr/copilot/privacy-and-protections) | [Microsoft DPA 내려받기](https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA) · [한국어 Word 파일(2026-11-01판)](https://www.microsoft.com/licensing/docs/documents/download/MicrosoftProductandServicesDPA%28WW%29%28Korean%29%28November2026%29%28CR%29.docx) |
+| Azure OpenAI(Microsoft Foundry에서 Azure가 판매하는 모델) | Azure 구독 계약과 Azure 제품 약관이 적용됩니다. Azure Portal의 비용 관리 및 청구에서 기관의 계약 유형을 확인합니다. 미리 보기 모델에는 추가 약관이 있고, Bing 검색과 Web IQ에는 Microsoft DPA가 적용되지 않습니다. [Azure 계약 유형 확인](https://learn.microsoft.com/azure/cost-management-billing/manage/view-all-accounts) · [Microsoft 계약 안내](https://www.microsoft.com/licensing/faqs/123) · [제품별 개인정보 약관](https://www.microsoft.com/licensing/terms/product/PrivacyandSecurityTerms/all) | [Microsoft DPA 내려받기](https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA) · [Foundry 데이터 처리 안내](https://learn.microsoft.com/ko-kr/azure/foundry/responsible-ai/openai/data-privacy) |
 
 #### 위탁 계약이 주는 보호
 
