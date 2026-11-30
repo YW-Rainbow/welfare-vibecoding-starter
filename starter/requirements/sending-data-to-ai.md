@@ -391,7 +391,7 @@ def token(name: str, case_id: str, role: str, secret: bytes) -> str:
 | 개인정보위 사전적정성 검토 제2024-017-237호: 의료기관 진료 대화를 OpenAI 기업용 API로 처리. 일반 조건은 업체 목적에 쓰여 처리위탁 요건을 갖추지 못하므로 기업용을 쓰게 함 | 개인정보보호위원회 공개본 | 2024.10 의결, 2026-11-20 확인 |
 | Microsoft 365 Copilot·Copilot Chat(업무용)은 DPA·Product Terms 적용, Bing 웹 쿼리는 DPA 밖, 한국 가입 테넌트는 저장만 한국 | learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection, Product Terms | 2026-11-20 확인 |
 | Claude를 Microsoft Foundry·Google Cloud(Anthropic 관리형)·Claude Platform on AWS로 쓰면 Anthropic 약관 적용. Foundry는 한국 Enterprise 계정 구독 불가 | learn.microsoft.com … foundry, docs.cloud.google.com … partner-models/claude, docs.aws.amazon.com … | 2026-11-20 확인 |
-| OpenAI DPA는 Services Agreement 5.3조로 약관에 편입, 서명본은 DPA 페이지의 양식(선택) | openai.com/policies/data-processing-addendum, openai.com/policies/services-agreement | 2026-11-20 확인 |
+| 기관에 적용되는 Services Agreement 5.3조가 OpenAI DPA를 계약에 포함함. 별도 서명본은 DPA 한국어 페이지 하단의 전자서명 양식으로 요청 | openai.com/policies/data-processing-addendum, openai.com/policies/services-agreement | 2026-11-20 확인 |
 | CLOVA Studio 약관 제10조: 고객 데이터에 개인정보를 포함하지 않아야 함 | ncloud.com 이용약관(CLOVA Studio) | 2026-11-20 확인 |
 
 **참고 자료:** 「개인정보 보호법」 제3조, 제22조, 제23조, 제26조, 제28조의2, 제28조의8. 개인정보보호위원회 「가명정보 처리 가이드라인」(2024.2 개정, 텍스트 등 비정형데이터 기준 신설), 「생성형 AI 개발·활용을 위한 개인정보 처리 안내서」(2025.8), 「생성형 AI 서비스 이용자를 위한 개인정보 보호 가이드」(2026.5). 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」의 고영향 인공지능과 생성형 AI 고지. 보건복지부 「보건의료 데이터 활용 가이드라인」.
