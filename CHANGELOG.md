@@ -48,14 +48,14 @@
 
 - [상품별 DPA 확인과 보관](agency/consent.md#상품별-dpa-확인과-보관)에 Google Workspace·Google Cloud·유료 Gemini API, ChatGPT·OpenAI API, Claude, Microsoft 365 Copilot·Copilot Chat, Azure OpenAI의 계약 확인 경로와 공식 문서 링크를 모았습니다. 기관에 적용되는 약관과 DPA 사본을 계약 적용 근거와 함께 보관하는 방법을 보완했습니다.
 
-### 1.6.3 접근성 권장 수준 (2026.12)
-
-- [`design.md`](starter/requirements/design.md)에 [권장 수준으로 점검하기](starter/requirements/design.md#권장-수준으로-점검하기)를 더했습니다. 한국형 웹 콘텐츠 접근성 지침 2.2(앱은 모바일 애플리케이션 콘텐츠 접근성 지침 2.0)로 점검하는 권장 기준이고, 어느 앱이든 골라 적용합니다. 외부에 공개하는 화면에 권합니다. 인증은 받지 않아도 되고, 받지 않았으면 인증 표시를 쓰지 않습니다. 법적 근거에 장애인차별금지법 제21조 제2항(스마트폰 앱)과 「디지털포용법」을 더했고, 고른 수준을 [`DECISION.md`](starter/templates/DECISION.md)에 적게 했습니다([`workflow.md`](starter/workflow.md) 12번, [`ethics.md`](starter/assess/ethics.md), [`glossary.md`](starter/reference/glossary.md)).
-
 ### 1.6.2 업무 점검 장부 (2026.12)
 
 - [`forms.md`](starter/assess/forms.md) 1부에 [업무 점검 장부](starter/assess/forms.md#업무-점검-장부)를 넣었습니다. 표를 복사해 기관의 구글 시트나 엑셀에 붙여 넣고 직원들이 함께 채웁니다. 1.0 이전에 HTML 도구(`tools/form-audit-ledger.html`)로 있다가 빠진 양식 점검 장부를 지금 기준에 맞춰 다시 만든 것입니다. 점검 단위를 양식에서 업무로 넓혀 양식이 없는 업무도 적고, 결정과 별도로 쓸 곳(정부 시스템, 전자결재, 개인 PC의 엑셀, 공유 시트, 앱)과 AI 활용을 적게 했습니다. 열은 기본 14개로 줄이고 기관에 필요한 열을 더해 쓰게 했습니다. 장부가 판정을 자동으로 내리지 않고, 직원들이 함께 보며 정합니다.
 - 1부의 판정 순서에서 근거를 법령, 보건복지부·지방자치단체의 지침이나 요구, 법인·기관 내규로 나눠 확인하게 했고, 폐지·통합에 정부 시스템(희망이음 등)으로 합치는 경우를 더했습니다.
+
+### 1.6.3 접근성 권장 수준 (2026.12)
+
+- [`design.md`](starter/requirements/design.md)에 [권장 수준으로 점검하기](starter/requirements/design.md#권장-수준으로-점검하기)를 더했습니다. 한국형 웹 콘텐츠 접근성 지침 2.2(앱은 모바일 애플리케이션 콘텐츠 접근성 지침 2.0)로 점검하는 권장 기준이고, 어느 앱이든 골라 적용합니다. 외부에 공개하는 화면에 권합니다. 인증은 받지 않아도 되고, 받지 않았으면 인증 표시를 쓰지 않습니다. 법적 근거에 장애인차별금지법 제21조 제2항(스마트폰 앱)과 「디지털포용법」을 더했고, 고른 수준을 [`DECISION.md`](starter/templates/DECISION.md)에 적게 했습니다([`workflow.md`](starter/workflow.md) 12번, [`ethics.md`](starter/assess/ethics.md), [`glossary.md`](starter/reference/glossary.md)).
 
 ## 1.5 기관 AI 가이드라인과 정보 등급별 도구 고르기 (2026.10)
 
