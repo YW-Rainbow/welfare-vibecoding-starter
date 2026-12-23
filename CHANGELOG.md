@@ -65,6 +65,7 @@
 - 원칙 7 '책임'의 핵심 기준은 담당자가 사람에 관한 결정을 직접 한다는 문장으로 시작합니다. 원래 자료와의 대조는 뒤로 옮겼습니다. 원칙 1 '생각'의 5절에는 AI가 참고한 자료나 원래 기록을 함께 남겨 다른 직원도 따라가 확인할 수 있게 한다는 기준을 더했습니다.
 - 1부 6절 운영에 "절차 정비"를 더했습니다. AI로 자동화하기 전에 없애거나 줄일 절차를 직원과 함께 먼저 정리합니다.
 - 가이드라인과 관련 문서의 '대상자'를 '당사자'로 맞췄습니다. 마스킹에 쓰는 역할 태그도 `[당사자]`로 바꿨습니다([`consent.md`](agency/consent.md), [`forms.md`](starter/assess/forms.md), [`glossary.md`](starter/reference/glossary.md), [`sending-data-to-ai.md`](starter/requirements/sending-data-to-ai.md)). 사람을 낮추는 말의 예로 든 "대상자 관리" 같은 문장은 그대로 두었습니다.
+- [AI 도구 선택과 앱의 AI 처리 기준](starter/requirements/sending-data-to-ai.md)에 Claude Opus 5.6과 Fable 5·5.1·5.2의 보관 기간과 무보관 조건을 AWS Bedrock과 Claude API로 나누어 적었습니다.
 
 ## 1.5 기관 AI 가이드라인과 정보 등급별 도구 고르기 (2026.10)
 
