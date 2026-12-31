@@ -67,6 +67,7 @@
 - 가이드라인과 관련 문서의 '대상자'를 '당사자'로 맞췄습니다. 마스킹에 쓰는 역할 태그도 `[당사자]`로 바꿨습니다([`consent.md`](agency/consent.md), [`forms.md`](starter/assess/forms.md), [`glossary.md`](starter/reference/glossary.md), [`sending-data-to-ai.md`](starter/requirements/sending-data-to-ai.md)). 사람을 낮추는 말의 예로 든 "대상자 관리" 같은 문장은 그대로 두었습니다.
 - [AI 도구 선택과 앱의 AI 처리 기준](starter/requirements/sending-data-to-ai.md)에 Claude Opus 5.6과 Fable 5·5.1·5.2의 보관 기간과 무보관 조건을 AWS Bedrock과 Claude API로 나누어 적었습니다.
 - 개인정보보호위원회 「에이전틱 AI 개인정보 처리 안내서」를 참고해 [브라우저에서 개인정보를 입력하기 전에 확인할 사항](starter/assess/agent-browser.md#운영-순서)과 [기관 봇의 작업을 승인할 때 기록할 내용](starter/assess/messenger-bot.md#권한과-사람의-확인)을 보완했습니다.
+- [기관 가이드라인](agency/ai-guideline.md#1부-윤리-원칙) 원칙 5와 부록 1 제8조에 당사자가 선택한 의사소통 방식을 존중한다는 기준을 추가했습니다. 당사자가 AI 비서로 전화했을 때 일반 문의에 답하는 방법과 본인 확인이 필요한 경우를 구분했습니다.
 
 ## 1.5 기관 AI 가이드라인과 정보 등급별 도구 고르기 (2026.10)
 
